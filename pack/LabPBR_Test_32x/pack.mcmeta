@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "LabPBR v14 - vanilla look, 32x PBR, 1098 block textures (opengl normals)",
+    "min_format": 75,
+    "max_format": 75
+  }
+}
